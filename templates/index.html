@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telecom Python Project Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <!-- Header -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">
+                📡 Telecom Python Project Portal
+            </span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-5">
+        <div class="text-center">
+            <h1 class="mb-3">Welcome 👋</h1>
+            <p class="lead">
+                This portal showcases real-time Telecom projects built using
+                <strong>Python + Flask</strong>
+            </p>
+        </div>
+
+        <!-- Project Cards -->
+        <div class="row mt-5">
+
+            <!-- Site Health Monitoring -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title">Site Health Monitoring</h5>
+                            <p class="card-text">
+                                Analyze telecom site performance using Python.
+                            </p>
+                        </div>
+                        <a href="/site-health" class="btn btn-primary mt-3">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EMF Compliance Checker -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title">EMF Compliance Checker</h5>
+                            <p class="card-text">
+                                Validate EMF levels as per safety standards.
+                            </p>
+                        </div>
+                        <a href="/emf-checker" class="btn btn-success mt-3">Open</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Excel Automation Tool -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-body text-center d-flex flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title">Excel Automation Tool</h5>
+                            <p class="card-text">
+                                Automate telecom Excel reports with Python.
+                            </p>
+                        </div>
+                        <a href="/excel-automation" class="btn btn-warning mt-3">Open</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        © 2026 | Built with ❤️ using Python & Flask
+    </footer>
+
+</body>
+</html>
